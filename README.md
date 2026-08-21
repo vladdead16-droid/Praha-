@@ -1,4 +1,4 @@
-index.html <!DOCTYPE html>
+koindex.html <!DOCTYPE html>
 <html lang="cs">
 <head>
 <meta charset="UTF-8">
